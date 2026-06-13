@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently working at Mastek<br>I am Senior Software Engineer with .NET tech stack and React.JS as frontend.
+I am currently working at Accenture<br>I am Team Lead with .NET tech stack and React.JS as frontend.
 
 
 ## 🌐 Socials:
